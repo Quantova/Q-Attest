@@ -66,6 +66,10 @@ Shared helpers live in [lib](lib). The gateway client is in [lib/gateway-client.
 
 The labs are written against the Quantova gateway. Every response field a lab reads is listed in the field table in [docs/how-the-labs-work.md](docs/how-the-labs-work.md). When a node you test names a field differently, the lab reports which field it could not read and points to that table.
 
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
+
 ## License
 
 Copyright 2026 Quantova Inc. See [LICENSE.md](LICENSE.md). These labs are provided for inspection and educational use. They are not a security audit, a guarantee, or financial advice.
